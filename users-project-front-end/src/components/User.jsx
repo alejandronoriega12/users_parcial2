@@ -6,7 +6,7 @@ export const User = ({ user = {} }) => {
       <div key={user.id} className="user-card">
         <img src={user.image} alt={user.name} className="user-image" />
         <h3 className="user-name">{user.name}</h3>
-        <p className="user-phone">{user.phone}</p> 
+        <p className="user-email">{user.email}</p> 
         <span className="user-id">ID: {user.id}</span>
       </div>
     </>
